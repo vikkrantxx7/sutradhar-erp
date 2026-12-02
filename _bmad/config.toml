@@ -1,0 +1,12 @@
+[core]
+project_name = "sutradhar-erp"
+output_folder = "{project-root}/_bmad-output"
+
+[modules.core-tools]
+design_system = ""
+
+[modules.creative]
+record_folder = "creative"
+
+[modules.method]
+repo_topology = "monorepo"
